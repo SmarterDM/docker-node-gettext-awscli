@@ -1,4 +1,4 @@
-FROM node:22.22.3
+FROM node:24.22.3
 
 # Install pnpm globally
 RUN npm install -g pnpm
